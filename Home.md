@@ -9,6 +9,6 @@ eh...looks like I need to figure out how to add an image here....
 ![screenshot](google-homepage/img/wiki-img/Screenshot_2019-02-27 star wars - Google Search.png)
 
 Oh oh, lets try again
-[[https://github.com/tshepomcode/google-homepage/img/wiki-img/Screenshot_2019-02-27 star wars - Google Search.png|alt=octocat]]
+[[https://github.com/tshepomcode/google-homepage/img/wiki-img/Screenshot_2019-02-27.png|alt=octocat]]
 
 Okay, let me shorten the name Screenshot_2019-02-27.png.
