@@ -1,1 +1,1 @@
-![grid-area](         google-homepage/img/wiki-img/Screenshot_2019-02-27.png       )
+![grid-area](https://github.com/tshepomcode/google-homepage/blob/master/img/wiki-img/Screenshot_2019-02-27.png)
